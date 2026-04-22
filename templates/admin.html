@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin</title>
+</head>
+<body>
+
+<h2>Admin Panel</h2>
+
+<form method="POST">
+    <input type="text" name="name" placeholder="Product Name" required><br>
+    <input type="number" name="price" placeholder="Price" required><br>
+    <input type="text" name="description" placeholder="Description"><br>
+    <button type="submit">Add Product</button>
+</form>
+
+<h3>Products</h3>
+
+{% for p in products %}
+<p>
+    {{ p[1] }} - ₹{{ p[2] }}
+    <a href="/delete/{{ p[0] }}">Delete</a>
+</p>
+{% endfor %}
+
+<a href="/">Back</a>
+
+</body>
+</html>

@@ -1,0 +1,140 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f6;
+}
+
+/* Navbar */
+h1 {
+    background-color: #131921;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Top Links */
+.top-links {
+    text-align: center;
+    margin: 15px;
+}
+
+.top-links a {
+    margin: 0 10px;
+    color: #007185;
+    font-weight: bold;
+}
+
+/* Product Grid */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Product Card */
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+/* Product Text */
+.card h3 {
+    margin-bottom: 10px;
+    color: #0f1111;
+}
+
+.card p {
+    margin-bottom: 8px;
+}
+
+/* Price */
+.card p:nth-child(2) {
+    font-size: 18px;
+    font-weight: bold;
+    color: #B12704;
+}
+
+/* Buttons */
+.card a {
+    display: inline-block;
+    background-color: #FFD814;
+    color: black;
+    padding: 8px 12px;
+    border-radius: 5px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.card a:hover {
+    background-color: #F7CA00;
+}
+
+/* Cart Page */
+h2 {
+    text-align: center;
+    margin: 20px;
+}
+
+p {
+    text-align: center;
+    margin: 10px;
+}
+
+/* Checkout Button */
+a[href="/checkout"] {
+    display: block;
+    width: 200px;
+    margin: 20px auto;
+    background-color: #FFA41C;
+    color: black;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+a[href="/checkout"]:hover {
+    background-color: #FF8F00;
+}
+
+/* Admin Form */
+form {
+    width: 300px;
+    margin: 20px auto;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #131921;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}

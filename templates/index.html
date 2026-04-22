@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Amazon</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>🛒 Mini Amazon</h1>
+
+
+<div class="top-links">
+    <a href="/cart">Cart</a>
+    <a href="/admin">Admin</a>
+</div>
+
+<a href="/cart">Go to Cart</a> |
+<a href="/admin">Admin</a>
+
+
+
+<div class="products">
+{% for p in products %}
+    <div class="card">
+        <h3>{{ p[1] }}</h3>
+        <p>₹{{ p[2] }}</p>
+        <p>{{ p[3] }}</p>
+        <a href="/add/{{ p[0] }}">Add to Cart</a>
+    </div>
+{% endfor %}
+</div>
+
+</body>
+</html>
